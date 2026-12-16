@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html, body, #root { margin: 0; height: 100%; background: #050505; }
+body { font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.font-mono { font-family: 'JetBrains Mono', 'SF Mono', Consolas, monospace !important; font-variant-ligatures: none; }
+
+@layer components {
+  .btn {
+    @apply flex items-center gap-1.5 h-9 px-3 text-sm border border-white/15 hover:border-white/50 hover:bg-white/5 transition disabled:opacity-30;
+  }
+}

@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# render temp / intermediate
+.render-tmp/
+*.tmp
+
+# media outputs (videos & audio are not versioned)
+*.mp4
+*.MP4
+*.mov
+*.webm
+*.wav
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
